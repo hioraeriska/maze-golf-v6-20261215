@@ -1,5 +1,5 @@
 import os
-e,=os.scandir('/input')
+e, = os.scandir('/input')
 f = open(e.path.replace('in','out'),'w')
 for s in open(e.path).read().split(' ')[1:]:
  n = int(s.split()[0])+1;s+=' '*n
